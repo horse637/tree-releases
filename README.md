@@ -7,3 +7,17 @@ Download it here:
 - **Linux:** [Tree.AppImage](https://github.com/horse637/tree-releases/raw/main/Tree.AppImage). Make it executable, then open it.
 
 The app asks for a key, then it installs Tree for Lunar Client, OneClient or Forge 1.8.9. When there's a new version it shows an Update button.
+
+## First start
+
+The first time you join a world or server, Tree tells you how to open the menu. It's Right Shift or `/tree`. You can change the key in the menu under Appearance, next to Menu key.
+
+![The first message in chat](pictures/chat.png)
+
+Under Configs there's one called **hypixel safe**. It's optional, click Load to use it. The Legit version doesn't have it.
+
+![The recommended config in the list](pictures/configs.png)
+
+When you load it for the first time, it asks which keys you want. Click a key, press the new one, then click Done. You can change them later under Configs.
+
+![Picking your keys](pictures/keys.png)
