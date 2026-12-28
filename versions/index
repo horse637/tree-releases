@@ -1,9 +1,9 @@
 app 3.0
-file 0.17.2.tar.zst
-tree-lunar-0.17.2.jar bd75cdaa3255c04761bf82f5c0076ccd9caaab6ed29378a0369dcc46133f5c25
-tree-fabric-0.17.2.jar c3acc3aaa690d3825dcff3e3bf784936bc9122f6052c83ea7f63ace602366795
-tree-0.17.2.jar 110bbfd9d957a892ae32ffa77318bdf90cf9cf050ce7a39d9dbec17241ccaee3
-tree-fabric-legit-0.17.2.jar 0e86b36e2bd1aa10f42e8ca1ff5fc57872d96bd93fe49da39a7a8834898c78c1
-tree-legit-0.17.2.jar c5ca8b7c76b6ec74cfff8cccdef1bb482f3b468b4a8825da7ad7afca4145f192
-tree-lunar-legit-0.17.2.jar 7e3e3d8e89c737ff743f32c260d41aefbc5dc90eba1c4d60da2c8623a0e07d4d
+file 0.17.3.tar.zst
+tree-lunar-0.17.3.jar 7770b04b892f3c601fe04ffa98145a4e70f5c3a2acc90d53e4344bae08ed803c
+tree-fabric-0.17.3.jar 6b2dcbfadeccb45098106479e6f2d696069de752a273e9ff0cf89b0ab79c6184
+tree-0.17.3.jar 8233a2e193f6663b0de3c974059cd9b198152d6a01d35a48c1744a6829a3b0f8
+tree-fabric-legit-0.17.3.jar e2a2557eb8a03fc355ff23fc7076e056f385f65a2cdafe45dc75e6d8ecbeaec5
+tree-legit-0.17.3.jar 3ca1e146e435a362e4c94c30570d2711182de64be100db5a0522f7c833cf79a5
+tree-lunar-legit-0.17.3.jar abc25a9540ac865fe40dab74fb30607f2934ae62aa5bc9a1a8dfb491dcb5a16a
 weave-loader-1.4.1.jar 4be68c5badad890953faa935b9781d88a4d0c9e32afee120fbaf1bf73b328d3f
