@@ -6,7 +6,9 @@ Download it here:
 - **Windows:** [Tree-Windows.zip](https://github.com/horse637/tree-releases/raw/main/Tree-Windows.zip). If Windows warns you, click More info, then Run anyway.
 - **Linux:** [Tree.AppImage](https://github.com/horse637/tree-releases/raw/main/Tree.AppImage). Make it executable, then open it.
 
-The app asks for a key, then it installs Tree for Lunar Client, OneClient or Forge 1.8.9. When there's a new version it shows an Update button.
+The app asks for a key, then it installs Tree for Lunar Client, OneClient or Forge 1.8.9.
+
+New versions install by themselves. On Lunar you get the newest one every time you start the game. On OneClient and Forge, Tree looks for a new one while you play and swaps the old file for it when you close the game.
 
 ## First start
 
