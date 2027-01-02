@@ -28,6 +28,7 @@ const MODULES = {
     ['Shop Loadouts', 'Buys a whole set of things in the Bed Wars shop with one click', 1],
     ['Instant Shop', 'Buys the moment you click in the Bed Wars shop, no waiting for your ping', 1],
     ['Auto Block In', 'Surrounds you with blocks'],
+    ['Bed Defender', 'Builds your bed defense with one key and repairs it after a fireball'],
     ['Auto Tool', "Swaps to the best tool in your hotbar for the block you're mining", 1],
     ['Fast Mine', 'Breaks blocks faster'],
     ['Fast Place', 'Places blocks faster while you hold right click'],
